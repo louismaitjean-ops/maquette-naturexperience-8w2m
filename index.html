@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NatureXperience – Guide de pêche &amp; animations nature en Eure-et-Loir (28)</title>
+<meta name="description" content="Guide de pêche à Chartres et éducateur sportif diplômé : pêche aux leurres du bord, en float tube et en bateau, tir à l'arc, carabine laser, sarbacane. Je me déplace en Eure-et-Loir avec tout le matériel.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3D2B">
+<meta property="og:title" content="NatureXperience – Guide de pêche & animations nature en Eure-et-Loir">
+<meta property="og:description" content="Pêche aux carnassiers, tir à l'arc, carabine laser, sarbacane : Jean Massy se déplace avec tout le matériel, secteur Chartres (28).">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/logo-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "NatureXperience",
+  "description": "Guide de pêche et éducateur sportif diplômé : pêche aux carnassiers, tir à l'arc, carabine laser, sarbacane et animations nature. Déplacement avec tout le matériel.",
+  "founder": {"@type": "Person", "name": "Jean Massy"},
+  "areaServed": ["Chartres", "Barjouville", "Eure-et-Loir"],
+  "address": {"@type": "PostalAddress", "addressLocality": "Barjouville", "postalCode": "28630", "addressCountry": "FR"},
+  "sameAs": ["https://www.facebook.com/", "https://www.instagram.com/naturexperience28/", "https://www.youtube.com/@jeanmassy5948"]
+}
+</script>
+<style>
+:root{
+  --foret:#1F3D2B;
+  --foret-2:#16301F;
+  --mousse:#4F7A4A;
+  --creme:#F4EFE3;
+  --creme-2:#EAE2D0;
+  --orange:#E8772E;
+  --orange-2:#CF6420;
+  --encre:#1B2A20;
+  --gris:#5C6A5F;
+  --r:18px;
+  --ombre:0 14px 40px -18px rgba(22,48,31,.45);
+  --titre:"Bebas Neue","Oswald",Impact,sans-serif;
+  --texte:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--texte);font-size:16px;line-height:1.6;color:var(--encre);background:var(--creme);-webkit-font-smoothing:antialiased;padding-bottom:76px}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titre);font-weight:400;letter-spacing:.02em;line-height:1;margin:0}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;font:600 1rem/1 var(--texte);padding:1em 1.5em;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,border-color .2s}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 10px 24px -10px rgba(232,119,46,.8)}
+.btn-orange:hover{background:var(--orange-2)}
+.btn-ghost{border-color:rgba(244,239,227,.7);color:var(--creme)}
+.btn-ghost:hover{background:var(--creme);color:var(--foret)}
+.btn-vert{background:var(--foret);color:var(--creme)}
+.btn-vert:hover{background:var(--mousse)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+/* ---------- Placeholders photo ---------- */
+.ph{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--mousse),var(--foret))}
+.ph::after{content:attr(data-photo);position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);font:600 .68rem/1.3 var(--texte);letter-spacing:.04em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.45);border:1px dashed rgba(255,255,255,.7);padding:.45em .7em;border-radius:6px;pointer-events:none}
+.ph .scene{position:absolute;inset:0;width:100%;height:100%}
+.ph .photo,.ph picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph picture img{width:100%;height:100%;object-fit:cover}
+a.ph{display:block}
+
+/* ---------- Header ---------- */
+.header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+.header.solid{background:rgba(22,48,31,.96);backdrop-filter:blur(8px);box-shadow:0 6px 24px -12px rgba(0,0,0,.5)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--creme)}
+.logo img,.logo svg{width:46px;height:46px;border-radius:50%}
+.logo b{font:400 1.6rem/1 var(--titre);letter-spacing:.04em}
+.logo b span{color:var(--orange)}
+.nav{display:none}
+.nav a{color:var(--creme);text-decoration:none;font-weight:500;font-size:.95rem;opacity:.9}
+.nav a:hover{opacity:1;color:#fff}
+.header .btn{display:none;padding:.8em 1.2em;font-size:.9rem}
+.burger{width:44px;height:44px;border:0;background:rgba(244,239,227,.12);border-radius:12px;color:var(--creme);display:grid;place-items:center;cursor:pointer}
+.burger svg{width:24px;height:24px}
+.menu-mobile{position:fixed;inset:72px 0 auto;background:var(--foret-2);padding:12px 20px 24px;display:grid;gap:4px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s}
+.menu-mobile.open{transform:none;opacity:1;visibility:visible}
+.menu-mobile a:not(.btn){color:var(--creme);text-decoration:none;font:400 1.7rem/1 var(--titre);letter-spacing:.04em;padding:.5em 0;border-bottom:1px solid rgba(244,239,227,.1)}
+.menu-mobile .btn{margin-top:14px}
+@media (min-width:960px){
+  .nav{display:flex;gap:28px}
+  .header .btn{display:inline-flex}
+  .burger,.menu-mobile{display:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--creme);isolation:isolate}
+.hero .ph{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,#F2B56B 0%,#E8954E 28%,#7E8F6B 52%,#2F5338 70%,#1F3D2B 100%)}
+.hero .ph::after{bottom:auto;top:88px;left:20px}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,48,31,.55) 0%,rgba(22,48,31,.2) 30%,rgba(22,48,31,.45) 60%,rgba(22,48,31,.95) 100%)}
+.hero .wrap{padding:140px 0 72px}
+.eyebrow{display:inline-flex;align-items:center;gap:.6em;font:600 .78rem/1 var(--texte);letter-spacing:.14em;text-transform:uppercase;color:#CFE3C4;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--orange)}
+.hero h1{font-size:clamp(3.2rem,13vw,7.4rem);max-width:11ch;text-shadow:0 4px 30px rgba(0,0,0,.25)}
+.hero h1 .eyebrow{display:flex;font-family:var(--texte);text-shadow:none;width:max-content;max-width:calc(100vw - 40px);line-height:1.4}
+.hero p.sub{font-size:clamp(1.05rem,2.8vw,1.3rem);max-width:34ch;margin:20px 0 30px;color:rgba(244,239,227,.92)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.scroll-hint{position:absolute;left:50%;bottom:18px;translate:-50% 0;width:26px;height:42px;border:2px solid rgba(244,239,227,.6);border-radius:20px;display:none}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;background:var(--creme);border-radius:2px;animation:molette 1.8s infinite}
+@keyframes molette{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@media (min-width:760px){.scroll-hint{display:block}.hero .wrap{padding-bottom:110px}}
+
+/* ---------- Bandeau confiance ---------- */
+.confiance{background:var(--foret);color:var(--creme);position:relative}
+.confiance ul{list-style:none;margin:0;padding:28px 0;display:grid;gap:18px}
+.confiance li{display:flex;align-items:center;gap:14px;font-weight:600}
+.confiance .ico{flex:none;width:52px;height:52px;border-radius:50%;background:rgba(244,239,227,.1);border:1.5px solid rgba(159,192,143,.5);display:grid;place-items:center;color:#CFE3C4}
+.confiance .ico svg{width:26px;height:26px}
+.confiance small{display:block;font-weight:400;opacity:.75;font-size:.85rem}
+@media (min-width:760px){.confiance ul{grid-template-columns:repeat(3,1fr);padding:34px 0}}
+
+/* ---------- Sections ---------- */
+section{padding:84px 0}
+.tete{max-width:680px;margin-bottom:40px}
+.tete .eyebrow{color:var(--mousse)}
+.tete h2{font-size:clamp(2.5rem,8vw,4rem);color:var(--foret)}
+.tete p{margin-top:14px;color:var(--gris);font-size:1.08rem}
+.sombre{background:var(--foret);color:var(--creme)}
+.sombre .tete h2{color:var(--creme)}
+.sombre .tete p{color:rgba(244,239,227,.78)}
+.sombre .tete .eyebrow{color:#9FC08F}
+
+/* ---------- Activités ---------- */
+.cartes{display:grid;gap:20px}
+@media (min-width:640px){.cartes{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.cartes{grid-template-columns:repeat(3,1fr)}.carte.large{grid-column:span 2}}
+.carte{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--ombre);display:flex;flex-direction:column;transition:transform .25s}
+.carte:hover{transform:translateY(-4px)}
+.carte .ph{aspect-ratio:16/10}
+.carte .corps{position:relative;padding:34px 22px 24px;flex:1}
+.carte .badge{position:absolute;top:-28px;left:20px;width:56px;height:56px;border-radius:50%;background:var(--foret);color:var(--creme);display:grid;place-items:center;border:4px solid #fff}
+.carte .badge svg{width:26px;height:26px}
+.carte h3{font-size:1.9rem;color:var(--foret);margin-bottom:8px}
+.carte p{color:var(--gris);margin:0}
+.carte .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.carte .tags span{font-size:.75rem;font-weight:600;background:var(--creme);color:var(--mousse);padding:.35em .75em;border-radius:999px}
+.carte.idee{background:var(--orange);color:#fff}
+.carte.idee .corps{display:flex;flex-direction:column;justify-content:center;padding:32px 24px}
+.carte.idee h3{color:#fff;font-size:2.4rem}
+.carte.idee p{color:rgba(255,255,255,.92);margin-bottom:20px}
+.carte.idee .ico-big{width:60px;height:60px;margin-bottom:14px}
+.carte.idee .btn{align-self:flex-start;background:#fff;color:var(--orange-2)}
+
+/* ---------- Pour qui ---------- */
+.publics{display:grid;gap:16px}
+@media (min-width:640px){.publics{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.publics{grid-template-columns:repeat(4,1fr)}}
+.public{background:rgba(244,239,227,.06);border:1px solid rgba(244,239,227,.14);border-radius:var(--r);padding:26px 22px}
+.public .ico{width:58px;height:58px;border-radius:16px;background:var(--mousse);display:grid;place-items:center;margin-bottom:18px;color:var(--creme)}
+.public .ico svg{width:30px;height:30px}
+.public h3{font-size:1.75rem;margin-bottom:8px}
+.public p{margin:0;color:rgba(244,239,227,.78);font-size:.95rem}
+
+/* ---------- Étapes ---------- */
+.etapes{list-style:none;padding:0;margin:0;display:grid;gap:18px;counter-reset:e}
+@media (min-width:860px){.etapes{grid-template-columns:repeat(3,1fr);gap:28px}}
+.etape{position:relative;background:#fff;border-radius:var(--r);padding:30px 24px 26px;box-shadow:var(--ombre)}
+.etape .num{font:400 4.2rem/.8 var(--titre);color:var(--orange);display:block;margin-bottom:12px}
+.etape h3{font-size:1.8rem;color:var(--foret);margin-bottom:8px}
+.etape p{margin:0;color:var(--gris)}
+@media (min-width:860px){
+  .etape:not(:last-child)::after{content:"";position:absolute;top:50px;right:-22px;width:16px;height:16px;border-top:3px solid var(--mousse);border-right:3px solid var(--mousse);transform:rotate(45deg);z-index:2}
+}
+.etapes-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.etapes-cta p{margin:0;color:var(--gris)}
+
+/* ---------- À propos ---------- */
+.apropos{background:var(--creme-2)}
+.apropos .grille{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.apropos .grille{grid-template-columns:5fr 6fr;gap:64px}}
+.portrait{position:relative}
+.portrait .ph{aspect-ratio:4/5;border-radius:calc(var(--r) * 1.4)}
+.portrait .ph::after{bottom:auto;top:12px}
+.portrait .ecusson{border-radius:50%;position:absolute;right:-10px;bottom:-22px;width:118px;height:118px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.25))}
+.apropos h2{font-size:clamp(2.5rem,8vw,4rem);color:var(--foret)}
+.apropos .chapo{font-size:1.2rem;font-weight:500;color:var(--foret);margin:18px 0}
+.valeurs{list-style:none;padding:0;margin:26px 0 30px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.valeurs li{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--foret);background:#fff;border-radius:12px;padding:12px 14px}
+.valeurs svg{width:22px;height:22px;color:var(--orange);flex:none}
+.signature{font:400 1.8rem/1 var(--titre);color:var(--mousse);letter-spacing:.05em}
+
+/* ---------- Galerie ---------- */
+.galerie{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;grid-auto-flow:dense}
+.galerie .ph{border-radius:14px;aspect-ratio:1}
+.galerie .ph.haute{grid-row:span 2;aspect-ratio:auto}
+.galerie .ph.video .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:rgba(232,119,46,.95);display:grid;place-items:center;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.galerie .ph.video .play svg{width:26px;height:26px;margin-left:4px}
+@media (min-width:760px){.galerie{grid-template-columns:repeat(4,1fr);gap:14px}.galerie .ph.large{grid-column:span 2;aspect-ratio:auto}}
+.reseaux{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.reseau{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;color:var(--foret);background:#fff;padding:.75em 1.15em;border-radius:999px;box-shadow:var(--ombre);transition:transform .2s}
+.reseau:hover{transform:translateY(-2px)}
+.reseau svg{width:22px;height:22px}
+.reseau small{font-weight:400;color:var(--gris)}
+.annonce{margin-top:44px;display:grid;gap:0;background:var(--foret);color:var(--creme);border-radius:calc(var(--r) * 1.3);overflow:hidden;box-shadow:var(--ombre)}
+@media (min-width:860px){.annonce{grid-template-columns:2fr 3fr}}
+.annonce .ph{min-height:220px}
+.annonce .txt{padding:30px 26px}
+.annonce .etiquette{display:inline-block;background:var(--orange);color:#fff;font:600 .75rem/1 var(--texte);letter-spacing:.1em;text-transform:uppercase;padding:.6em .9em;border-radius:999px;margin-bottom:14px}
+.annonce h3{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:10px}
+.annonce p{color:rgba(244,239,227,.82)}
+.annonce .infos{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem;margin-bottom:20px;color:#CFE3C4}
+.annonce .infos span{display:inline-flex;align-items:center;gap:6px}
+.annonce .infos svg{width:18px;height:18px}
+
+/* ---------- Avis ---------- */
+.avis-liste{display:grid;gap:18px}
+@media (min-width:860px){.avis-liste{grid-template-columns:repeat(3,1fr)}}
+.avis{position:relative;background:#fff;border-radius:var(--r);padding:28px 24px;box-shadow:var(--ombre);border:2px dashed rgba(79,122,74,.35)}
+.avis .exemple{position:absolute;top:-12px;right:16px;background:var(--creme-2);color:var(--mousse);font:700 .68rem/1 var(--texte);letter-spacing:.08em;text-transform:uppercase;padding:.55em .8em;border-radius:999px;border:1px dashed var(--mousse)}
+.avis .etoiles{display:flex;gap:2px;color:var(--orange);margin-bottom:12px}
+.avis .etoiles svg{width:20px;height:20px}
+.avis blockquote{margin:0 0 18px;font-size:1.02rem;color:var(--encre)}
+.avis .qui{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--gris)}
+.avis .qui i{width:42px;height:42px;border-radius:50%;background:var(--creme-2);display:grid;place-items:center;font:400 1.2rem/1 var(--titre);color:var(--mousse);font-style:normal}
+.avis .qui b{display:block;color:var(--foret)}
+
+/* ---------- Contact ---------- */
+.contact .grille{display:grid;gap:28px}
+@media (min-width:960px){.contact .grille{grid-template-columns:3fr 2fr;gap:40px}}
+form{background:#fff;color:var(--encre);border-radius:calc(var(--r) * 1.3);padding:26px 22px;display:grid;gap:16px;box-shadow:var(--ombre)}
+@media (min-width:640px){form{grid-template-columns:1fr 1fr;padding:34px}.plein{grid-column:1/-1}}
+label{display:grid;gap:6px;font-weight:600;font-size:.9rem;color:var(--foret)}
+input,select,textarea{font:inherit;font-weight:400;font-size:1rem;color:var(--encre);background:var(--creme);border:1.5px solid transparent;border-radius:12px;padding:.85em 1em;width:100%;transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--mousse);background:#fff}
+textarea{min-height:130px;resize:vertical}
+form .btn{width:100%}
+.form-note{font-size:.8rem;color:var(--gris);margin:0}
+.form-ok{display:none;background:#E5F0DF;color:var(--foret);border-radius:12px;padding:14px 16px;font-weight:600}
+.form-ok.show{display:block}
+.cote{display:grid;gap:18px;align-content:start}
+.appel{display:flex;align-items:center;gap:16px;background:var(--orange);color:#fff;border-radius:calc(var(--r) * 1.3);padding:22px;text-decoration:none;box-shadow:0 16px 34px -16px rgba(232,119,46,.9);transition:transform .2s,background .2s}
+.appel:hover{transform:translateY(-3px);background:var(--orange-2)}
+.appel .rond{width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;flex:none}
+.appel .rond svg{width:30px;height:30px}
+.appel b{display:block;font:400 2.3rem/1 var(--titre);letter-spacing:.04em}
+.appel small{opacity:.9}
+.zone{background:rgba(244,239,227,.06);border:1px solid rgba(244,239,227,.14);border-radius:calc(var(--r) * 1.3);padding:24px 22px}
+.zone h3{font-size:1.8rem;margin-bottom:12px}
+.carte-zone{position:relative;aspect-ratio:16/10;border-radius:14px;background:radial-gradient(circle at 50% 50%,rgba(232,119,46,.35) 0 18%,rgba(159,192,143,.18) 19% 46%,transparent 47%),repeating-linear-gradient(45deg,rgba(244,239,227,.04) 0 2px,transparent 2px 14px),#173322;margin-bottom:14px;overflow:hidden}
+.carte-zone .pin{position:absolute;left:50%;top:50%;translate:-50% -100%;color:var(--orange);width:34px;height:34px}
+.carte-zone .ville{position:absolute;font-size:.72rem;font-weight:600;color:rgba(244,239,227,.8);letter-spacing:.04em}
+.zone ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.zone li{font-size:.82rem;background:rgba(244,239,227,.1);padding:.4em .8em;border-radius:999px}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--foret-2);color:rgba(244,239,227,.8);padding:52px 0 28px;font-size:.92rem}
+.footer .haut{display:grid;gap:28px}
+@media (min-width:860px){.footer .haut{grid-template-columns:2fr 1fr 1fr;align-items:start}}
+.footer h4{font:400 1.4rem/1 var(--titre);letter-spacing:.05em;color:var(--creme);margin:0 0 12px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer a{text-decoration:none}
+.footer a:hover{color:#fff;text-decoration:underline}
+.footer .rs{display:flex;gap:10px}
+.footer .rs a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(244,239,227,.08)}
+.footer .rs a:hover{background:var(--mousse);text-decoration:none}
+.footer .rs svg{width:20px;height:20px}
+.footer .bas{border-top:1px solid rgba(244,239,227,.12);margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.82rem}
+.footer .byweb b{color:var(--creme)}
+
+/* ---------- Barre mobile collante ---------- */
+.barre-mobile{position:fixed;inset:auto 0 0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(22,48,31,.97);backdrop-filter:blur(8px);box-shadow:0 -8px 24px -10px rgba(0,0,0,.45)}
+.barre-mobile .btn{padding:.95em 1em}
+@media (min-width:960px){.barre-mobile{display:none}body{padding-bottom:0}}
+
+/* ---------- Téléphone : version compacte ---------- */
+.glisser{display:none}
+@media (max-width:599px){
+  html{scroll-padding-top:64px}
+  body{font-size:15px;padding-bottom:62px}
+  .wrap{width:calc(100% - 32px)}
+  .btn{font-size:.92rem;padding:.8em 1.15em}
+  .ph::after{font-size:.56rem;padding:.35em .55em;left:8px;bottom:8px;max-width:calc(100% - 16px)}
+
+  /* header */
+  .header .wrap{height:60px}
+  .logo{gap:8px}
+  .logo img,.logo svg{width:36px;height:36px}
+  .logo b{font-size:1.3rem}
+  .burger{width:40px;height:40px;border-radius:10px}
+  .burger svg{width:20px;height:20px}
+  .menu-mobile{inset:60px 0 auto;padding:8px 16px 18px}
+  .menu-mobile a:not(.btn){font-size:1.35rem;padding:.45em 0}
+
+  /* hero */
+  .hero{min-height:calc(100svh - 62px)}
+  .hero .ph::after{top:70px;left:16px}
+  .hero .wrap{padding:100px 0 34px}
+  .hero h1{font-size:2.9rem;max-width:12ch}
+  .hero h1 .eyebrow{font-size:.66rem;margin-bottom:12px}
+  .hero p.sub{font-size:.98rem;margin:14px 0 20px}
+  .hero .ctas{gap:8px}
+  .hero .ctas .btn{flex:1 1 auto;padding:.8em 1em;font-size:.88rem}
+
+  /* bandeau confiance */
+  .confiance ul{grid-template-columns:repeat(3,1fr);gap:8px;padding:18px 0}
+  .confiance li{flex-direction:column;text-align:center;gap:8px;font-size:.74rem;line-height:1.3}
+  .confiance .ico{width:40px;height:40px}
+  .confiance .ico svg{width:20px;height:20px}
+  .confiance small{display:none}
+
+  /* sections */
+  section{padding:48px 0}
+  .tete{margin-bottom:22px}
+  .tete h2,.apropos h2{font-size:2.05rem}
+  .tete p{font-size:.94rem;margin-top:10px}
+  .eyebrow{font-size:.68rem;margin-bottom:10px}
+  .eyebrow::before{width:20px}
+
+  /* activités et avis : carrousel glissant */
+  .cartes,.avis-liste{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:16px 16px 16px;scroll-padding-inline:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .cartes::-webkit-scrollbar,.avis-liste::-webkit-scrollbar{display:none}
+  .cartes>*,.avis-liste>*{flex:0 0 80%;scroll-snap-align:start}
+  .js .cartes .reveal,.js .avis-liste .reveal{opacity:1;transform:none}
+  .cartes{padding-top:4px}
+  .glisser{display:flex;align-items:center;gap:6px;margin:-4px 0 0;font-size:.78rem;font-weight:600;color:var(--mousse)}
+  .glisser::after{content:"";width:22px;height:2px;background:currentColor}
+  .carte{border-radius:14px}
+  .carte .ph{aspect-ratio:16/9}
+  .carte .ph::after{bottom:auto;top:8px}
+  .carte .corps{padding:28px 16px 16px}
+  .carte .badge{width:44px;height:44px;top:-22px;left:14px;border-width:3px}
+  .carte .badge svg{width:20px;height:20px}
+  .carte h3{font-size:1.5rem;margin-bottom:6px}
+  .carte p{font-size:.88rem;line-height:1.5}
+  .carte .tags{margin-top:10px}
+  .carte .tags span{font-size:.68rem}
+  .carte.idee .corps{padding:22px 18px}
+  .carte.idee h3{font-size:1.9rem}
+  .carte.idee .ico-big{width:42px;height:42px;margin-bottom:8px}
+  .carte.idee p{margin-bottom:14px}
+
+  /* pour qui : grille 2 x 2 */
+  .publics{grid-template-columns:1fr 1fr;gap:10px}
+  .public{padding:16px 14px;border-radius:14px}
+  .public .ico{width:40px;height:40px;border-radius:12px;margin-bottom:10px}
+  .public .ico svg{width:22px;height:22px}
+  .public h3{font-size:1.2rem;margin-bottom:6px}
+  .public p{font-size:.8rem;line-height:1.45}
+
+  /* étapes : lignes compactes */
+  .etapes{gap:10px}
+  .etape{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:start;padding:16px;border-radius:14px}
+  .etape .num{grid-row:span 2;font-size:2.6rem;margin:0}
+  .etape h3{font-size:1.35rem;margin-bottom:4px}
+  .etape p{font-size:.88rem;line-height:1.5}
+  .etapes-cta{margin-top:20px}
+  .etapes-cta .btn{width:100%}
+  .etapes-cta p{width:100%;text-align:center;font-size:.85rem}
+
+  /* à propos */
+  .apropos .grille{gap:30px}
+  .portrait{max-width:260px;margin-inline:auto;width:100%}
+  .portrait .ph{aspect-ratio:1;border-radius:18px}
+  .portrait .ecusson{width:76px;height:76px;right:-8px;bottom:-16px}
+  .apropos .chapo{font-size:1rem;margin:12px 0}
+  .apropos p{font-size:.92rem}
+  .valeurs{gap:8px;margin:18px 0 20px}
+  .valeurs li{font-size:.85rem;padding:9px 11px;border-radius:10px}
+  .valeurs svg{width:18px;height:18px}
+  .signature{font-size:1.4rem}
+
+  /* galerie */
+  .galerie{grid-template-columns:repeat(3,1fr);gap:6px}
+  .galerie .ph{border-radius:10px}
+  .galerie .ph:last-child{display:none}
+  .galerie .ph::after{font-size:.48rem;left:5px;bottom:5px;max-width:calc(100% - 10px)}
+  .galerie .ph.video .play{width:38px;height:38px}
+  .galerie .ph.video .play svg{width:16px;height:16px;margin-left:2px}
+  .reseaux{gap:8px;margin-top:18px}
+  .reseau{font-size:.85rem;padding:.6em .9em}
+  .reseau svg{width:18px;height:18px}
+  .reseau small{display:none}
+  .reseaux{flex-wrap:nowrap}
+  .reseau{flex:1;justify-content:center;gap:6px;padding:.65em .4em;font-size:.8rem}
+  .annonce{margin-top:28px;border-radius:16px}
+  .annonce .ph{min-height:140px}
+  .annonce .txt{padding:20px 18px}
+  .annonce h3{font-size:1.75rem}
+  .annonce p{font-size:.9rem}
+  .annonce .infos{font-size:.82rem;margin-bottom:14px}
+  .annonce .btn{width:100%}
+
+  /* avis */
+  .avis{padding:20px 18px;border-radius:14px}
+  .avis .etoiles svg{width:16px;height:16px}
+  .avis blockquote{font-size:.9rem;margin-bottom:14px}
+  .avis .qui{font-size:.8rem}
+  .avis .qui i{width:34px;height:34px;font-size:1rem}
+
+  /* contact */
+  .contact .grille{gap:16px}
+  form{padding:18px 16px;gap:12px;border-radius:16px}
+  label{font-size:.82rem;gap:4px}
+  input,select,textarea{font-size:16px;padding:.65em .85em;border-radius:10px}
+  textarea{min-height:96px}
+  .form-note{font-size:.74rem}
+  .appel{padding:14px 16px;gap:12px;border-radius:16px}
+  .appel .rond{width:46px;height:46px}
+  .appel .rond svg{width:22px;height:22px}
+  .appel b{font-size:1.7rem}
+  .appel small{font-size:.76rem}
+  .zone{padding:18px 16px;border-radius:16px}
+  .zone h3{font-size:1.4rem;margin-bottom:10px}
+  .carte-zone{aspect-ratio:16/9}
+  .zone p{font-size:.88rem}
+  .zone li{font-size:.74rem}
+
+  /* footer */
+  .footer{padding:36px 0 20px;font-size:.85rem}
+  .footer .haut{grid-template-columns:1fr 1fr;gap:22px}
+  .footer .haut>div:first-child{grid-column:1/-1}
+  .footer h4{font-size:1.15rem;margin-bottom:8px}
+  .footer .rs a{width:38px;height:38px}
+  .footer .bas{margin-top:24px;padding-top:16px;font-size:.75rem;flex-direction:column}
+
+  /* barre collante */
+  .barre-mobile{gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  .barre-mobile .btn{padding:.75em .8em;font-size:.9rem}
+}
+
+/* ---------- Apparition au scroll ---------- */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .hero .reveal{opacity:1;transform:none;transition:none;animation:monte .8s ease both}
+.js .hero .reveal.d1{animation-delay:.12s}.js .hero .reveal.d2{animation-delay:.24s}
+@keyframes monte{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.js .reveal.d1{transition-delay:.08s}.js .reveal.d2{transition-delay:.16s}.js .reveal.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .scroll-hint::after{animation:none}
+  .js .hero .reveal{animation:none}
+  .btn,.carte,.reseau,.appel{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Symboles réutilisés -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="sapins" viewBox="0 0 400 120" preserveAspectRatio="none">
+      <path d="M0 120V78l14-22 10 14 14-34 14 30 12-18 14 28 16-40 16 34 12-20 14 26 16-46 16 40 12-22 14 28 14-34 14 26 12-16 16 30 16-44 16 38 12-20 14 26 14-32 14 28 12-18 16 32V120z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ecusson" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="58" fill="#1F3D2B"/>
+      <circle cx="60" cy="60" r="51" fill="none" stroke="#F4EFE3" stroke-width="2.5"/>
+      <circle cx="60" cy="60" r="45" fill="#F4EFE3"/>
+      <path d="M15 74h90a45 45 0 0 1-90 0z" fill="#4F7A4A"/>
+      <path d="M60 24l13 20h-7l11 16h-7l11 16H39l11-16h-7l11-16h-7z" fill="#1F3D2B"/>
+      <path d="M36 44l9 14h-5l8 12h-5l7 10H26l7-10h-5l8-12h-5z" fill="#1F3D2B" opacity=".85"/>
+      <path d="M84 44l9 14h-5l8 12h-5l7 10H70l7-10h-5l8-12h-5z" fill="#1F3D2B" opacity=".85"/>
+      <path d="M30 88c10-4 20 4 30 0s20-4 30 0" fill="none" stroke="#F4EFE3" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M38 96c8-3 15 3 22 0s15-3 22 0" fill="none" stroke="#F4EFE3" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4l14 8-14 8z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ========== HEADER ========== -->
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="logo" href="#accueil" aria-label="NatureXperience, retour en haut">
+      <img src="assets/img/logo-192.png" alt="" width="46" height="46">
+      <b>Nature<span>X</span>perience</b>
+    </a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#activites">Activités</a>
+      <a href="#pour-qui">Pour qui ?</a>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-orange" href="#contact">Réserver une sortie</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="menu-mobile" id="menu-mobile" aria-label="Menu mobile">
+    <a href="#activites">Activités</a>
+    <a href="#pour-qui">Pour qui ?</a>
+    <a href="#comment">Comment ça marche</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn-orange" href="#contact">Réserver une sortie</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="accueil" style="padding:0">
+  <div class="ph"><picture><source media="(max-width:700px)" srcset="assets/img/hero-m.webp"><img class="photo" src="assets/img/hero.webp" alt="Sortie float tube au lever du soleil sur un étang d'Eure-et-Loir" fetchpriority="high"></picture></div>
+  <div class="wrap">
+    <h1 class="reveal"><span class="eyebrow">Guide de pêche Chartres · Eure-et-Loir</span>Vivez la pêche et la nature autrement</h1>
+    <p class="sub reveal d1">Guide de pêche &amp; éducateur sportif en Eure-et-Loir. Je me déplace avec tout le matériel.</p>
+    <div class="ctas reveal d2">
+      <a class="btn btn-orange" href="#contact"><svg><use href="#i-cal"/></svg>Réserver une sortie</a>
+      <a class="btn btn-ghost" href="#activites">Découvrir les activités</a>
+    </div>
+  </div>
+  <span class="scroll-hint" aria-hidden="true"></span>
+</section>
+
+<!-- ========== CONFIANCE ========== -->
+<div class="confiance">
+  <ul class="wrap">
+    <li class="reveal">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.2 17 22l-5-3-5 3 1.5-8.8"/></svg></span>
+      <span>Éducateur sportif diplômé<small>Pédagogie et sécurité avant tout</small></span>
+    </li>
+    <li class="reveal d1">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-1.5 13h-15z"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <span>Matériel fourni<small>Cannes, leurres, arcs, gilets…</small></span>
+    </li>
+    <li class="reveal d2">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 15h13V6H1z"/><path d="M14 9h4l3 3v3h-7"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span>
+      <span>Je me déplace chez vous<small>ou au bord de l'eau</small></span>
+    </li>
+  </ul>
+</div>
+
+<!-- ========== ACTIVITÉS ========== -->
+<section id="activites">
+  <div class="wrap">
+    <div class="tete reveal">
+      <span class="eyebrow">Les activités</span>
+      <h2>Guide de pêche à Chartres, tir à l'arc &amp; activités nature</h2>
+      <p>Carnassiers au leurre, adresse et précision : choisissez votre aventure, j'apporte tout le reste.</p>
+    </div>
+
+    <div class="cartes">
+      <article class="carte reveal">
+        <div class="ph"><img class="photo" src="assets/img/bord.webp" alt="Enfants pêchant du bord d'un étang" loading="lazy" decoding="async"></div>
+        <div class="corps">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c3-4 7-5 11-5 3 0 5 2 7 5-2 3-4 5-7 5-4 0-8-1-11-5z"/><path d="M3 12l-1-3M3 12l-1 3"/><circle cx="16" cy="11" r=".8" fill="currentColor"/></svg></span>
+          <h3>Pêche aux leurres du bord</h3>
+          <p>Brochet, sandre, perche, black-bass : apprenez à lire l'eau et à animer un leurre, en toute simplicité.</p>
+          <div class="tags"><span>Débutant OK</span><span>Dès 8 ans</span></div>
+        </div>
+      </article>
+
+      <article class="carte reveal d1">
+        <div class="ph"><img class="photo" src="assets/img/float.webp" alt="Jeune pêcheur en float tube montrant sa perche" loading="lazy" decoding="async"></div>
+        <div class="corps">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="14" rx="9" ry="4"/><ellipse cx="12" cy="14" rx="4" ry="1.6"/><path d="M2 20c2 1 4-1 6 0s4 1 6 0 4-1 6 0" stroke-linecap="round"/></svg></span>
+          <h3>Pêche en float tube</h3>
+          <p>Glissez sans bruit au plus près des postes. Une immersion totale, encadrée et sécurisée.</p>
+          <div class="tags"><span>Gilet fourni</span><span>Ados &amp; adultes</span></div>
+        </div>
+      </article>
+
+      <article class="carte reveal d2">
+        <div class="ph"><img class="photo" src="assets/img/bateau.webp" alt="Pêcheur en bateau avec un brochet" loading="lazy" decoding="async"></div>
+        <div class="corps">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15h20l-3 5H5z"/><path d="M12 15V3l6 9h-6"/></svg></span>
+          <h3>Pêche en bateau</h3>
+          <p>Prospectez les grands plans d'eau à la recherche du poisson de l'année, sondeur à l'appui.</p>
+          <div class="tags"><span>Carnassiers</span><span>Sortie à la journée</span></div>
+        </div>
+      </article>
+
+      <article class="carte reveal">
+        <div class="ph"><img class="photo" src="assets/img/arc.webp" alt="Enfant au tir à l'arc devant les cibles" loading="lazy" decoding="async"></div>
+        <div class="corps">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span>
+          <h3>Tir à l'arc</h3>
+          <p>Concentration, posture, lâcher : la discipline idéale pour les enfants comme pour les grands.</p>
+          <div class="tags"><span>Dès 6 ans</span><span>Groupes</span></div>
+        </div>
+      </article>
+
+      <article class="carte reveal d1">
+        <div class="ph"><img class="photo" src="assets/img/laser.webp" alt="Groupe d'enfants à la carabine laser en gymnase" loading="lazy" decoding="async"></div>
+        <div class="corps">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg></span>
+          <h3>Carabine laser</h3>
+          <p>Le frisson du tir sportif, sans munitions ni danger. Parfait pour les anniversaires.</p>
+          <div class="tags"><span>100 % sécurisé</span><span>Intérieur ou extérieur</span></div>
+        </div>
+      </article>
+
+      <article class="carte reveal d2">
+        <div class="ph" data-photo="Photo à remplacer : sarbacane" style="background:linear-gradient(170deg,#E4D7B9,#8DA575 55%,#2F5338)">
+          <svg class="scene" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M20 140 L230 80" stroke="#1F3D2B" stroke-width="9" stroke-linecap="round"/><path d="M250 75 l28-8" stroke="#F4EFE3" stroke-width="3" stroke-linecap="round"/><path d="M278 67l8-6m-8 6 10 2" stroke="#E8772E" stroke-width="3"/></svg>
+        </div>
+        <div class="corps">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 19 17 7"/><path d="m19 5 2-2M19 5l-1 3M19 5l3 0"/></svg></span>
+          <h3>Sarbacane</h3>
+          <p>Souffle, visée et éclats de rire : une activité étonnante, accessible à tous.</p>
+          <div class="tags"><span>Tous âges</span><span>Ludique</span></div>
+        </div>
+      </article>
+
+      <article class="carte idee large reveal">
+        <div class="corps">
+          <svg class="ico-big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg>
+          <h3>Votre idée ?</h3>
+          <p>Escrime ludique, vélo, jeux sportifs, découverte de la faune… Parlez-moi de votre projet, je construis l'activité sur mesure.</p>
+          <a class="btn" href="#contact">Proposer une activité</a>
+        </div>
+      </article>
+    </div>
+    <p class="glisser" aria-hidden="true">Faites glisser pour voir toutes les activités</p>
+  </div>
+</section>
+
+<!-- ========== POUR QUI ========== -->
+<section class="sombre" id="pour-qui">
+  <div class="wrap">
+    <div class="tete reveal">
+      <span class="eyebrow">Pour qui ?</span>
+      <h2>Animation pêche en Eure-et-Loir, pour tous les publics</h2>
+      <p>Une sortie en famille ou une journée pour 30 personnes : j'adapte le rythme, le niveau et le lieu.</p>
+    </div>
+    <div class="publics">
+      <div class="public reveal">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></svg></span>
+        <h3>Débutants &amp; familles</h3>
+        <p>Jamais tenu une canne ? Parfait. On commence par les bases, dans la bonne humeur.</p>
+      </div>
+      <div class="public reveal d1">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
+        <h3>Enfants &amp; anniversaires</h3>
+        <p>Un anniversaire nature dont on se souvient : défis, tir à l'arc et premières prises.</p>
+      </div>
+      <div class="public reveal d2">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+        <h3>Groupes &amp; CE</h3>
+        <p>Séminaire, team building, sortie de comité d'entreprise : du concret, du dehors, du collectif.</p>
+      </div>
+      <div class="public reveal d3">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-5h4v5"/></svg></span>
+        <h3>Écoles, mairies &amp; centres de loisirs</h3>
+        <p>Animations pédagogiques encadrées par un éducateur diplômé, sur une demi-journée ou un cycle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COMMENT ÇA MARCHE ========== -->
+<section id="comment">
+  <div class="wrap">
+    <div class="tete reveal">
+      <span class="eyebrow">Comment ça marche</span>
+      <h2>Trois étapes, zéro prise de tête</h2>
+    </div>
+    <ol class="etapes">
+      <li class="etape reveal">
+        <span class="num">01</span>
+        <h3>Vous me contactez</h3>
+        <p>Par téléphone ou via le formulaire : dites-moi qui vous êtes et ce qui vous fait envie.</p>
+      </li>
+      <li class="etape reveal d1">
+        <span class="num">02</span>
+        <h3>On choisit ensemble</h3>
+        <p>L'activité, le lieu et la date. Je vous conseille selon l'âge, le niveau et la saison.</p>
+      </li>
+      <li class="etape reveal d2">
+        <span class="num">03</span>
+        <h3>J'arrive, vous profitez</h3>
+        <p>Je viens avec tout le matériel. Vous n'avez plus qu'à vivre le moment.</p>
+      </li>
+    </ol>
+    <div class="etapes-cta reveal">
+      <a class="btn btn-orange" href="#contact">Réserver une sortie</a>
+      <p>Réponse rapide, devis gratuit.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== À PROPOS ========== -->
+<section class="apropos" id="a-propos">
+  <div class="wrap grille">
+    <div class="portrait reveal">
+      <div class="ph"><img class="photo" src="assets/img/jean.webp" alt="Jean Massy en float tube avec une perche" loading="lazy" decoding="async"></div>
+      <img class="ecusson" src="assets/img/logo-192.png" alt="Logo NatureXperience">
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow" style="color:var(--mousse)">À propos</span>
+      <h2>Moi, c'est Jean</h2>
+      <p class="chapo">Éducateur sportif diplômé et passionné de pêche depuis toujours, j'ai créé NatureXperience pour partager ce qui me fait vibrer : l'eau, le silence du petit matin et ce frisson quand ça mord.</p>
+      <p>Mon métier, c'est de rendre la nature accessible. Je prends le temps d'expliquer, je m'adapte à chacun et je veille à la sécurité de tous. Que vous soyez un enfant qui découvre l'arc ou un pêcheur qui rêve de son premier gros brochet, je suis là pour vous faire progresser… et vous faire sourire.</p>
+      <ul class="valeurs">
+        <li><svg><use href="#i-check"/></svg>Passion</li>
+        <li><svg><use href="#i-check"/></svg>Pédagogie</li>
+        <li><svg><use href="#i-check"/></svg>Sécurité</li>
+        <li><svg><use href="#i-check"/></svg>Partage</li>
+      </ul>
+      <span class="signature">Jean Massy · NatureXperience</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALERIE / ACTUS ========== -->
+<section id="galerie">
+  <div class="wrap">
+    <div class="tete reveal">
+      <span class="eyebrow">Galerie &amp; actus</span>
+      <h2>Au bord de l'eau, en images</h2>
+      <p>Les plus belles prises, les sorties de groupe et les coulisses : suivez l'aventure sur les réseaux.</p>
+    </div>
+
+    <div class="galerie reveal">
+      <div class="ph haute"><img class="photo" src="assets/img/g1.webp" alt="Jeune pêcheur avec un brochet" loading="lazy" decoding="async"></div>
+      <div class="ph"><img class="photo" src="assets/img/g4.webp" alt="Pêcheur montrant deux belles perches" loading="lazy" decoding="async"></div>
+      <a class="ph video" href="https://www.youtube.com/watch?v=OYb2wYnQdNY" target="_blank" rel="noopener" aria-label="Voir la vidéo de présentation sur YouTube"><img class="photo" src="assets/img/video.webp" alt="Vidéo : sortie en float tubes" loading="lazy" decoding="async"><span class="play"><svg><use href="#i-play"/></svg></span></a>
+      <div class="ph large"><img class="photo" src="assets/img/g3.webp" alt="Escrime ludique avec un groupe d'enfants" loading="lazy" decoding="async"></div>
+      <div class="ph"><img class="photo" src="assets/img/g7.webp" alt="Deux float tubes sur un étang" loading="lazy" decoding="async"></div>
+      <div class="ph"><img class="photo" src="assets/img/g8.webp" alt="Deux enfants fiers de leurs perches" loading="lazy" decoding="async"></div>
+      <div class="ph"><img class="photo" src="assets/img/g6.webp" alt="Perche relâchée dans l'eau" loading="lazy" decoding="async"></div>
+      <div class="ph large"><img class="photo" src="assets/img/g2.webp" alt="Deux jeunes pêcheurs en waders avec leurs perches" loading="lazy" decoding="async"></div>
+      <div class="ph"><img class="photo" src="assets/img/g5.webp" alt="Initiation au tir à l'arc" loading="lazy" decoding="async"></div>
+    </div>
+
+    <div class="reseaux reveal">
+      <a class="reseau" href="https://www.instagram.com/naturexperience28/" target="_blank" rel="noopener"><svg style="color:#C13584"><use href="#i-ig"/></svg>Instagram <small>@naturexperience28</small></a>
+      <a class="reseau" href="https://www.facebook.com/search/top?q=NatureXperience" target="_blank" rel="noopener"><svg style="color:#1877F2"><use href="#i-fb"/></svg>Facebook <small>NatureXperience</small></a>
+      <a class="reseau" href="https://www.youtube.com/@jeanmassy5948" target="_blank" rel="noopener"><svg style="color:#FF0000"><use href="#i-yt"/></svg>YouTube <small>Jean Massy</small></a>
+    </div>
+
+    <aside class="annonce reveal" aria-label="Prochaine animation">
+      <div class="ph"><img class="photo" src="assets/img/annonce.webp" alt="Belle bourriche de perches" loading="lazy" decoding="async"></div>
+      <div class="txt">
+        <span class="etiquette">Prochaine animation</span>
+        <h3>Journée carnassier avec Illex &amp; Gunki</h3>
+        <div class="infos">
+          <span><svg><use href="#i-pin"/></svg>Avenir Pêche Chasse, Barjouville</span>
+          <span><svg><use href="#i-cal"/></svg>Date à confirmer</span>
+        </div>
+        <p>Démonstrations de leurres, conseils de montage et échanges avec les marques. Passez me voir en magasin !</p>
+        <a class="btn btn-orange" href="https://www.facebook.com/search/top?q=NatureXperience" target="_blank" rel="noopener">Suivre l'événement</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ========== AVIS ========== -->
+<section class="apropos" id="avis">
+  <div class="wrap">
+    <div class="tete reveal">
+      <span class="eyebrow" style="color:var(--mousse)">Avis clients</span>
+      <h2>Ils sont repartis avec le sourire</h2>
+    </div>
+    <div class="avis-liste">
+      <figure class="avis reveal" style="margin:0">
+        <span class="exemple">Exemple à remplacer</span>
+        <div class="etoiles" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>« Texte d'avis à remplacer : sortie en famille, retour d'un parent sur la pédagogie et l'ambiance. »</blockquote>
+        <figcaption class="qui"><i>A</i><span><b>Prénom N.</b>Sortie pêche en famille</span></figcaption>
+      </figure>
+      <figure class="avis reveal d1" style="margin:0">
+        <span class="exemple">Exemple à remplacer</span>
+        <div class="etoiles" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>« Texte d'avis à remplacer : anniversaire d'enfant avec tir à l'arc et carabine laser. »</blockquote>
+        <figcaption class="qui"><i>B</i><span><b>Prénom N.</b>Anniversaire enfant</span></figcaption>
+      </figure>
+      <figure class="avis reveal d2" style="margin:0">
+        <span class="exemple">Exemple à remplacer</span>
+        <div class="etoiles" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>« Texte d'avis à remplacer : sortie de comité d'entreprise ou animation en centre de loisirs. »</blockquote>
+        <figcaption class="qui"><i>C</i><span><b>Structure / entreprise</b>Groupe &amp; CE</span></figcaption>
+      </figure>
+    </div>
+    <p class="glisser" aria-hidden="true">Faites glisser</p>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="sombre contact" id="contact">
+  <div class="wrap">
+    <div class="tete reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Réservez votre sortie nature</h2>
+      <p>Un projet, une question, une date en tête ? Écrivez-moi ou appelez-moi, je vous réponds rapidement.</p>
+    </div>
+    <div class="grille">
+      <form id="form" class="reveal" novalidate>
+        <label>Nom<input type="text" name="nom" autocomplete="name" required placeholder="Votre nom"></label>
+        <label>Téléphone<input type="tel" name="tel" autocomplete="tel" required placeholder="06 00 00 00 00"></label>
+        <label>Activité souhaitée
+          <select name="activite" required>
+            <option value="">Choisir…</option>
+            <option>Pêche aux leurres du bord</option>
+            <option>Pêche en float tube</option>
+            <option>Pêche en bateau</option>
+            <option>Tir à l'arc</option>
+            <option>Carabine laser</option>
+            <option>Sarbacane</option>
+            <option>Activité sur mesure</option>
+          </select>
+        </label>
+        <label>Date souhaitée<input type="date" name="date"></label>
+        <label class="plein">Message<textarea name="message" placeholder="Nombre de personnes, âges, lieu, envies…"></textarea></label>
+        <div class="plein" style="display:grid;gap:10px">
+          <button class="btn btn-orange" type="submit">Envoyer ma demande</button>
+          <p class="form-note">Vos informations servent uniquement à vous recontacter.</p>
+          <p class="form-ok" id="form-ok" role="status">Merci ! (Maquette : le formulaire sera branché à la mise en ligne.)</p>
+        </div>
+      </form>
+
+      <div class="cote">
+        <a class="appel reveal" href="tel:+33600000000">
+          <span class="rond"><svg><use href="#i-tel"/></svg></span>
+          <span><b>Appeler Jean</b><small>06 XX XX XX XX · numéro à compléter</small></span>
+        </a>
+        <div class="zone reveal d1">
+          <h3>Zone d'intervention</h3>
+          <div class="carte-zone" aria-hidden="true">
+            <svg class="pin"><use href="#i-pin"/></svg>
+            <span class="ville" style="left:50%;top:56%;translate:-50% 0">Chartres · Barjouville</span>
+            <span class="ville" style="left:8%;top:14%">Dreux</span>
+            <span class="ville" style="left:10%;bottom:12%">Châteaudun</span>
+            <span class="ville" style="right:8%;top:22%">Maintenon</span>
+            <span class="ville" style="right:10%;bottom:16%">Voves</span>
+          </div>
+          <p style="margin:0 0 12px;color:rgba(244,239,227,.8)">Chartres, Eure-et-Loir et alentours. Plus loin ? Demandez, on trouve une solution.</p>
+          <ul><li>Chartres</li><li>Barjouville</li><li>Lucé</li><li>Mainvilliers</li><li>Dreux</li><li>Châteaudun</li><li>Nogent-le-Rotrou</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="haut">
+      <div>
+        <a class="logo" href="#accueil" style="margin-bottom:14px"><img src="assets/img/logo-192.png" alt="" width="46" height="46"><b>Nature<span>X</span>perience</b></a>
+        <p style="max-width:40ch">Guide de pêche &amp; éducateur sportif diplômé. Animations pêche, tir à l'arc et activités nature en Eure-et-Loir (28).</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul><li><a href="#activites">Activités</a></li><li><a href="#pour-qui">Pour qui ?</a></li><li><a href="#comment">Comment ça marche</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Suivez-moi</h4>
+        <div class="rs">
+          <a href="https://www.facebook.com/search/top?q=NatureXperience" target="_blank" rel="noopener" aria-label="Facebook NatureXperience"><svg><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/naturexperience28/" target="_blank" rel="noopener" aria-label="Instagram naturexperience28"><svg><use href="#i-ig"/></svg></a>
+          <a href="https://www.youtube.com/@jeanmassy5948" target="_blank" rel="noopener" aria-label="YouTube Jean Massy"><svg><use href="#i-yt"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© <span id="annee">2026</span> NatureXperience · <a href="#">Mentions légales</a> · <a href="#">Confidentialité</a></span>
+      <span class="byweb">Site réalisé par <b>ByWeb</b></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== BARRE MOBILE COLLANTE ========== -->
+<div class="barre-mobile">
+  <a class="btn btn-orange" href="tel:+33600000000"><svg><use href="#i-tel"/></svg>Appeler</a>
+  <a class="btn btn-vert" href="#contact" style="border-color:rgba(244,239,227,.25)"><svg><use href="#i-cal"/></svg>Réserver</a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var header=document.getElementById('header');
+  var onScroll=function(){header.classList.toggle('solid',window.scrollY>40)};
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu-mobile');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open);
+    header.classList.add('solid');
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+  var els=document.querySelectorAll('main section:not(.hero) .reveal, .confiance .reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!this.checkValidity()){this.reportValidity();return}
+    document.getElementById('form-ok').classList.add('show');
+  });
+  document.getElementById('annee').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
